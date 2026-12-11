@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">名称索引</string>
+    <string name="search_hint">请输入关键字</string>
+    <string name="clear_search">清除</string>
+    <string name="index_rail">字母索引，上下滑动可定位</string>
+    <string name="empty_result">没有匹配的名称</string>
+    <string name="letter_preview">当前字母 %1$s</string>
+</resources>
